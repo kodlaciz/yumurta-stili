@@ -1,0 +1,264 @@
+{
+ "DUR": 93.6,
+ "FPS": 30,
+ "end": 83.8,
+ "shots": [
+  {
+   "a": 0,
+   "b": 3.84,
+   "kind": "nesne",
+   "set": null,
+   "flash": []
+  },
+  {
+   "a": 3.84,
+   "b": 8.24,
+   "kind": "ikili",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 8.24,
+   "b": 10.19,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 10.19,
+   "b": 13.16,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 13.16,
+   "b": 17.85,
+   "kind": "yakin",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 17.85,
+   "b": 20.56,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 20.56,
+   "b": 24.42,
+   "kind": "nesne",
+   "set": null,
+   "flash": []
+  },
+  {
+   "a": 24.42,
+   "b": 27.15,
+   "kind": "yakin",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 27.15,
+   "b": 33.04,
+   "kind": "nesne",
+   "set": null,
+   "flash": []
+  },
+  {
+   "a": 33.04,
+   "b": 35.75,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 35.75,
+   "b": 40.36,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 40.36,
+   "b": 43.58,
+   "kind": "nesne",
+   "set": null,
+   "flash": []
+  },
+  {
+   "a": 43.58,
+   "b": 47.35,
+   "kind": "yakin",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 47.35,
+   "b": 52.779999999999994,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 52.779999999999994,
+   "b": 56.32,
+   "kind": "genis",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 56.32,
+   "b": 59.779999999999994,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 59.779999999999994,
+   "b": 64.8,
+   "kind": "nesne",
+   "set": null,
+   "flash": []
+  },
+  {
+   "a": 64.8,
+   "b": 68.32000000000001,
+   "kind": "yakin",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 68.32000000000001,
+   "b": 71.52,
+   "kind": "ikili",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 71.52,
+   "b": 74.72,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 74.72,
+   "b": 77.37,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  },
+  {
+   "a": 77.37,
+   "b": 83.55,
+   "kind": "nesne",
+   "set": null,
+   "flash": []
+  },
+  {
+   "a": 83.55,
+   "b": 93.6,
+   "kind": "tek",
+   "set": "kafe",
+   "flash": []
+  }
+ ],
+ "lines": [
+  {
+   "start": 0,
+   "end": 3.7,
+   "spk": "CIRAK"
+  },
+  {
+   "start": 4.14,
+   "end": 5.62,
+   "spk": "HOCA"
+  },
+  {
+   "start": 6.44,
+   "end": 10.12,
+   "spk": "CIRAK"
+  },
+  {
+   "start": 10.44,
+   "end": 12.54,
+   "spk": "HOCA"
+  },
+  {
+   "start": 13.36,
+   "end": 17.32,
+   "spk": "CIRAK"
+  },
+  {
+   "start": 18.1,
+   "end": 23.34,
+   "spk": "HOCA"
+  },
+  {
+   "start": 24.62,
+   "end": 26.56,
+   "spk": "CIRAK"
+  },
+  {
+   "start": 27.4,
+   "end": 32.64,
+   "spk": "HOCA"
+  },
+  {
+   "start": 33.24,
+   "end": 35.22,
+   "spk": "CIRAK"
+  },
+  {
+   "start": 36,
+   "end": 42.86,
+   "spk": "HOCA"
+  },
+  {
+   "start": 43.78,
+   "end": 46.82,
+   "spk": "CIRAK"
+  },
+  {
+   "start": 47.6,
+   "end": 52.16,
+   "spk": "HOCA"
+  },
+  {
+   "start": 52.98,
+   "end": 59.48,
+   "spk": "HOCA"
+  },
+  {
+   "start": 59.98,
+   "end": 64.68,
+   "spk": "HOCA"
+  },
+  {
+   "start": 65,
+   "end": 71.28,
+   "spk": "HOCA"
+  },
+  {
+   "start": 71.72,
+   "end": 77.02,
+   "spk": "HOCA"
+  },
+  {
+   "start": 77.62,
+   "end": 83.8,
+   "spk": "HOCA"
+  },
+  {
+   "start": 83.8,
+   "end": 88.64,
+   "spk": "HOCA"
+  }
+ ],
+ "music": {
+  "key": "Dm",
+  "bpm": 64
+ }
+}
