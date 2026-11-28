@@ -5,3 +5,7 @@ numpy
 torch
 transformers
 librosa
+# analiz/araclar (ölçüm araçları)
+opencv-python-headless
+yt-dlp
+# isteğe bağlı, olc.py --metin için: faster-whisper

@@ -7,3 +7,6 @@ ref/
 *.mp4
 !ornek/is-odasi.mp4
 __pycache__/
+# indirilen referans videolar (analiz/araclar/referans_indir.py; yalnızca ölçüm için, yeniden yayınlanmaz)
+referans_video/
+*.kolaj.jpg

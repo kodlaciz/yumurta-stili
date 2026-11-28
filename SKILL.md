@@ -7,6 +7,8 @@ description: Make a 30-65 s vertical story Short in the "egg-head" style (flat w
 
 Sample: `stories/is-odasi/` (38.8 s, Turkish, Mimar Sinan's soot room, AI Studio voice trimmed and sped up ×1.3). The finished video is `ornek/is-odasi.mp4`.
 
+Measurement tools (download references with the original audio, measure any video, compare against a reference set, cheap contact sheet): `analiz/araclar/README.md`. After every render, run `olc.py` + `karsilastir.py` on the output and fix what is out of range before watching it.
+
 Measured style targets: `STIL_KITABI.md` (summary) and `analiz/` (seven reports, raw numbers in `analiz/veri/`). Annotated reference frames: `referans/`. Read the style book before writing anything.
 
 ## Rules

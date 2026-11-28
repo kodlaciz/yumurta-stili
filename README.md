@@ -20,6 +20,7 @@ Remotion, React, Blender ya da yapay zekâ video üreticisi yok. Sadece Claude (
 |---|---|
 | `SKILL.md` | Claude için skill: baştan sona iş akışı, kurallar, tuzaklar |
 | `STIL_KITABI.md` | 10 referans Short'tan ölçülen sayılar: metin, kamera, ışık, karakterin yüz ölçüleri, altyazı; örnek videonun aynı ölçülerle karşılaştırması |
+| `analiz/araclar/` | Ölçüm araçları: referans indirme (orijinal ses), kare kare ölçüm, referansla karşılaştırma + kanca kuralları, ucuz kontrol kolajı. Bkz. [analiz/araclar/README.md](analiz/araclar/README.md) |
 | `analiz/` | Yedi ayrıntılı rapor (ışık, renk, karakter, çizgi, derinlik, hareket, doku): her ölçüm referansta ve örnek videoda, hedef aralıklar ve kurallar. `analiz/veri/` ham ölçüm sonuçlarını (JSON) tutuyor |
 | `referans/` | Ölçüm işlenmiş referans kolajları: çizgi kalınlığı, ışık ve hale, renk aileleri, yüz ölçüleri, kamera hareketi; her birinin yanında örnek videodan aynı ölçüyle bir kare |
 | `engine/` | Motor: `render.mjs` (kare yakalama), `faces.mjs` (karakter sayfası: bütün karakterler × bütün ifadeler), `src/post.js` (mürekkep + lens bulanıklığı + ışık halesi + renk), `src/toon.js` (karakterler, yüz ifadeleri, gölge kartı ve 3B kol), `src/camera.js` (kamera), `src/vista.js` (pencere manzaraları, delikli duvar), `src/props.js` (3B kandil, çizgili kemer), `src/paint.js` (boyalı dokular: taş, ahşap, halı, çini, kuşak, kubbe), `src/fx.js` (duman, rüzgâr, ışık huzmesi, toz), `src/captions.js`, `audio/mix.py` (sentez müzik + efekt + miks) |
